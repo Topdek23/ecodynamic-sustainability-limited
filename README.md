@@ -23,7 +23,7 @@ To change it, update `CUSTOMER_FORM_URL` in `script.js` and the fallback link in
 6. Deploy.
 
 No Node.js build, server, database or environment variables are required. Customer submissions are handled by Tally, not by this website.
-
+Website deployment is managed through Vercel.
 ## Before public launch
 - Confirm the Tally form and notification settings with ESL.
 - Submit a test entry using clearly marked test details, then check that the response appears in Tally and the internal notification reaches the intended mailbox.
